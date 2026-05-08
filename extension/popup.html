@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Child Safe Browsing</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">🛡️</div>
+      <h1>Child Safe Browsing</h1>
+    </header>
+
+    <div class="status-card" id="backendStatus">
+      <div class="status-dot offline" id="statusDot"></div>
+      <div class="status-info">
+        <span class="status-label">Backend</span>
+        <span class="status-value" id="statusText">Checking...</span>
+      </div>
+    </div>
+
+    <div class="status-card" id="userCard">
+      <div class="user-icon" id="userIcon">👤</div>
+      <div class="status-info">
+        <span class="status-label">Current User</span>
+        <span class="status-value" id="userName">Detecting...</span>
+      </div>
+    </div>
+
+    <div class="policy-badge" id="policyBadge">
+      <span id="policyText">Loading...</span>
+    </div>
+
+    <!-- Enrollment Section -->
+    <div class="enrollment-section" id="enrollmentSection">
+      <div id="enrollmentNeeded" style="display: none;">
+        <p class="enroll-prompt">No parent face enrolled yet. Set up face recognition to get started.</p>
+        <button class="btn btn-primary" id="startEnrollBtn">Setup Parent Face</button>
+      </div>
+      <div id="enrollmentProgress" style="display: none;">
+        <p class="enroll-progress-text" id="enrollProgressText">Capturing...</p>
+        <div class="progress-bar">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+      </div>
+      <div id="enrollmentDone" style="display: none;">
+        <p class="enroll-done-text">✓ Parent face enrolled</p>
+        <button class="btn btn-small btn-danger" id="resetEnrollBtn">Reset Enrollment</button>
+      </div>
+    </div>
+
+    <div class="modules">
+      <h2>Module Status</h2>
+      <div class="module-item">
+        <span class="module-dot placeholder" id="mod-face"></span>
+        <span>Face Recognition</span>
+      </div>
+      <div class="module-item">
+        <span class="module-dot placeholder" id="mod-text"></span>
+        <span>Text Classification</span>
+      </div>
+      <div class="module-item">
+        <span class="module-dot placeholder" id="mod-image"></span>
+        <span>Image Classification</span>
+      </div>
+      <div class="module-item">
+        <span class="module-dot placeholder" id="mod-url"></span>
+        <span>URL Detection</span>
+      </div>
+    </div>
+
+    <footer>
+      <p>v0.1.0 &middot; BTP Project</p>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

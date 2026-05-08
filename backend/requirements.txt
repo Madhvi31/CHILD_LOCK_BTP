@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+python-multipart
+numpy
+Pillow
+pydantic
+insightface
+opencv-python
+onnxruntime
+transformers
+torch
+requests

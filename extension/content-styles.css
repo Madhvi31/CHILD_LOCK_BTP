@@ -1,0 +1,21 @@
+/* Blur effect applied to flagged images */
+.childsafe-blurred {
+  filter: blur(25px) !important;
+  transition: filter 0.3s ease;
+  pointer-events: none;
+  user-select: none;
+}
+
+.childsafe-blurred:hover::after {
+  content: "Image hidden for safety";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(0, 0, 0, 0.7);
+  color: white;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 12px;
+  z-index: 999999;
+}
